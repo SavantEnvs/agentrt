@@ -1,0 +1,5 @@
+{"type":"hello","last_seq":0}
+{"type":"input","kind":"prompt","text":"hello world","opts":{"model":"m","think":true}}
+{"type":"input","kind":"confirm","request_id":"c1","behavior":"allow"}
+{"type":"control_response","request_id":"g7","decision":"deny"}
+{"type":"input","kind":"paste","text":"line \"two\"\n\u00e9"}

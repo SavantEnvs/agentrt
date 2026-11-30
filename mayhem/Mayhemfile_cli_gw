@@ -1,0 +1,10 @@
+project: savantenvs/agentrt
+target: cli_gw
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cli_gw/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_cli_gw
+    libfuzzer: true
+    timeout: 10

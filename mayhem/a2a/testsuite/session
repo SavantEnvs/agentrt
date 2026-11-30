@@ -1,0 +1,6 @@
+register_agent	{"agent_id":"a1","name":"agent","endpoint":"http://x","capabilities":["chat"]}
+create_task	{"agent_id":"a1","description":"do it"}
+get_agent_card	{"agent_id":"a1"}
+discover_agents	{}
+send_message	{"task_id":"t1","content":"hi"}
+stats	{}

@@ -1,0 +1,10 @@
+project: savantenvs/agentrt
+target: provider_chat
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/provider_chat/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_provider_chat
+    libfuzzer: true
+    timeout: 5

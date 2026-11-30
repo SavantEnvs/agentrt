@@ -1,0 +1,10 @@
+model:
+  name: gpt
+  params: [1, 2.5, true]
+  base: &b {k: v}
+  ref: *b
+---
+list:
+  - "quoted \n"
+  - |
+    block

@@ -1,0 +1,1 @@
+{"id":"c1","model":"m","choices":[{"index":0,"message":{"role":"assistant","content":"hi <tool_call>{\"name\":\"f\",\"arguments\":{}}</tool_call>","tool_calls":[{"id":"t1","type":"function","function":{"name":"f","arguments":"{}"}}]},"finish_reason":"stop"}],"usage":{"prompt_tokens":1,"completion_tokens":2,"total_tokens":3}}

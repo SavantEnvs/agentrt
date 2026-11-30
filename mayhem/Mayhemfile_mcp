@@ -1,0 +1,10 @@
+project: savantenvs/agentrt
+target: mcp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mcp/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_mcp
+    libfuzzer: true
+    timeout: 5

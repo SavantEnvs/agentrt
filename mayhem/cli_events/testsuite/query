@@ -1,0 +1,2 @@
+{"type":"input","kind":"query","id":"q1","method":"system.status","params":{"verbose":true}}
+{"type":"input","kind":"cancel"}

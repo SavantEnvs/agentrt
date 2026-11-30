@@ -1,0 +1,9 @@
+test_airy_regex commons/tests/unit/test_airy_regex.c
+test_jsonrpc commons/tests/unit/test_jsonrpc.c
+test_hall_event commons/tests/unit/test_hall_event.c
+test_config_unified commons/tests/unit/test_config_unified.c
+test_a2a_adapter protocols/tests/test_a2a_adapter.c
+test_mcp_adapter protocols/tests/test_mcp_adapter.c
+test_protocol_detect protocols/tests/test_protocol_detect.c
+test_cli_ev tools/airy_cli/tests/test_cli_ev.c
+test_cli_gw tools/airy_cli/tests/test_cli_gw.c

@@ -1,0 +1,5 @@
+initialize	{"protocolVersion":"2024-11-05","capabilities":{}}
+tools/list	{}
+tools/call	{"name":"echo","arguments":{"x":1}}
+resources/read	{"uri":"file:///x"}
+prompts/get	{"name":"p"}

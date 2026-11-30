@@ -1,0 +1,10 @@
+project: savantenvs/agentrt
+target: cli_events
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cli_events/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_cli_events
+    libfuzzer: true
+    timeout: 10

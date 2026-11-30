@@ -1,0 +1,7 @@
+@event: message
+data: {"type":"run_start","run_id":"r1"}
+
+data: {"type":"text","text":"hi"}
+
+data: {"type":"run_end","status":"ok"}
+

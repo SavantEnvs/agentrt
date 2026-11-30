@@ -1,0 +1,10 @@
+project: savantenvs/agentrt
+target: a2a
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/a2a/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_a2a
+    libfuzzer: true
+    timeout: 5
